@@ -1,0 +1,13 @@
+C:\Users\Александр\Desktop\учёба\5 семестр\Курсач «Тактильное изучение организма»\Organism\Organism.Tests\bin\Debug\net48\Organism.Tests.exe.config
+C:\Users\Александр\Desktop\учёба\5 семестр\Курсач «Тактильное изучение организма»\Organism\Organism.Tests\bin\Debug\net48\Organism.Tests.exe
+C:\Users\Александр\Desktop\учёба\5 семестр\Курсач «Тактильное изучение организма»\Organism\Organism.Tests\bin\Debug\net48\Organism.Tests.pdb
+C:\Users\Александр\Desktop\учёба\5 семестр\Курсач «Тактильное изучение организма»\Organism\Organism.Tests\bin\Debug\net48\Organism.Core.dll
+C:\Users\Александр\Desktop\учёба\5 семестр\Курсач «Тактильное изучение организма»\Organism\Organism.Tests\bin\Debug\net48\Organism.Core.pdb
+C:\Users\Александр\Desktop\учёба\5 семестр\Курсач «Тактильное изучение организма»\Organism\Organism.Tests\obj\Debug\net48\Organism.Tests.csproj.AssemblyReference.cache
+C:\Users\Александр\Desktop\учёба\5 семестр\Курсач «Тактильное изучение организма»\Organism\Organism.Tests\obj\Debug\net48\Organism.Tests.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Александр\Desktop\учёба\5 семестр\Курсач «Тактильное изучение организма»\Organism\Organism.Tests\obj\Debug\net48\Organism.Tests.AssemblyInfoInputs.cache
+C:\Users\Александр\Desktop\учёба\5 семестр\Курсач «Тактильное изучение организма»\Organism\Organism.Tests\obj\Debug\net48\Organism.Tests.AssemblyInfo.cs
+C:\Users\Александр\Desktop\учёба\5 семестр\Курсач «Тактильное изучение организма»\Organism\Organism.Tests\obj\Debug\net48\Organism.Tests.csproj.CoreCompileInputs.cache
+C:\Users\Александр\Desktop\учёба\5 семестр\Курсач «Тактильное изучение организма»\Organism\Organism.Tests\obj\Debug\net48\Organism.DA7D6402.Up2Date
+C:\Users\Александр\Desktop\учёба\5 семестр\Курсач «Тактильное изучение организма»\Organism\Organism.Tests\obj\Debug\net48\Organism.Tests.exe
+C:\Users\Александр\Desktop\учёба\5 семестр\Курсач «Тактильное изучение организма»\Organism\Organism.Tests\obj\Debug\net48\Organism.Tests.pdb
