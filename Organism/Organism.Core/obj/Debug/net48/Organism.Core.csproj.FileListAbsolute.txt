@@ -1,9 +1,0 @@
-C:\Users\Александр\Desktop\учёба\5 семестр\Курсач «Тактильное изучение организма»\Organism\Organism.Core\bin\Debug\net48\Organism.Core.dll
-C:\Users\Александр\Desktop\учёба\5 семестр\Курсач «Тактильное изучение организма»\Organism\Organism.Core\bin\Debug\net48\Organism.Core.pdb
-C:\Users\Александр\Desktop\учёба\5 семестр\Курсач «Тактильное изучение организма»\Organism\Organism.Core\obj\Debug\net48\Organism.Core.csproj.AssemblyReference.cache
-C:\Users\Александр\Desktop\учёба\5 семестр\Курсач «Тактильное изучение организма»\Organism\Organism.Core\obj\Debug\net48\Organism.Core.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\Александр\Desktop\учёба\5 семестр\Курсач «Тактильное изучение организма»\Organism\Organism.Core\obj\Debug\net48\Organism.Core.AssemblyInfoInputs.cache
-C:\Users\Александр\Desktop\учёба\5 семестр\Курсач «Тактильное изучение организма»\Organism\Organism.Core\obj\Debug\net48\Organism.Core.AssemblyInfo.cs
-C:\Users\Александр\Desktop\учёба\5 семестр\Курсач «Тактильное изучение организма»\Organism\Organism.Core\obj\Debug\net48\Organism.Core.csproj.CoreCompileInputs.cache
-C:\Users\Александр\Desktop\учёба\5 семестр\Курсач «Тактильное изучение организма»\Organism\Organism.Core\obj\Debug\net48\Organism.Core.dll
-C:\Users\Александр\Desktop\учёба\5 семестр\Курсач «Тактильное изучение организма»\Organism\Organism.Core\obj\Debug\net48\Organism.Core.pdb
